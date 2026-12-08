@@ -1,0 +1,15 @@
+[package]
+name = "fhe-engine"
+description = "FHE core (TFHE-rs) for a privacy-preserving federated intrusion detection system"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+common = { workspace = true }
+tfhe = { workspace = true }
+serde = { workspace = true }
+bincode = { workspace = true }
+thiserror = { workspace = true }
+rayon = { workspace = true }
